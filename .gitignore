@@ -4,6 +4,9 @@
 05_documentation/
 06_source_material/
 07_audit/
+08_submission/
+05_source_data/
+06_source_records/
 !03_code/public/**/07_audit/
 !03_code/public/**/07_audit/*.py
 

@@ -62,7 +62,7 @@ for i in range(3):
 for i in range(3):
     ax.text(x[i], means[i] + sds[i] + 0.18, f'{means[i]:.2f}',
             ha='center', va='bottom', fontsize=11)
-ax.text(x[3], 0.20, 'ND\n<0.01\nSurvival <0.15%', ha='center', va='bottom',
+ax.text(x[3], 0.20, 'ND\n<1 × 10⁶ CFU/mL\nSurvival <0.15%', ha='center', va='bottom',
         fontsize=10.5, fontweight='bold', color='#9E2A2B')
 ax.set_xticks(x, labels)
 ax.set_xlim(-0.55, 3.55)
@@ -75,7 +75,7 @@ ax.spines['right'].set_visible(False)
 ax.tick_params(axis='x', length=0, pad=5)
 ax.tick_params(axis='y', direction='out', length=4)
 ax.text(0.985, 0.94,
-        'Mean ± SD; n = 3 plates\nND = not detected; LOD = 0.01 ×10⁸ CFU/mL',
+        'Mean ± SD; n = 3 plates\nND = not detected; LOD = 1 × 10⁶ CFU/mL',
         transform=ax.transAxes, ha='right', va='top', fontsize=10.5)
 fig.text(0.008, 0.94, 'E', fontsize=25, fontweight='bold', ha='left', va='top')
 fig.subplots_adjust(left=0.075, right=0.985, top=0.80, bottom=0.255)

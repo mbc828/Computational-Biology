@@ -70,9 +70,11 @@ for grp, files, fn in [
         print(f'{grp:20s} {os.path.basename(f):32s} CFU={c}')
 
 print('\n== 活/死染色（红通道=死菌）==')
+# 统一从 RGB 复合图读取红色通道。黄芩素 ch01 文件为绿色通道，
+# 不能作为死菌红通道输入；control 复合图红色通道在本归档中全为 0。
 for grp, files in [
-    ('Control', ['control 1_ch01.tif', 'control 2_ch01.tif']),
-    ('Baicalein', ['中药1_ch01.tif', '中药2_ch01.tif']),
+    ('Control', ['control 1.tif', 'control 2.tif']),
+    ('Baicalein', ['中药 1.tif', '中药 2.tif']),
     ('SHXD formula 125', ['整方1.jpg', '整方2.jpg', '整方3.jpg']),
 ]:
     for f in files:

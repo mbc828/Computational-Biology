@@ -1,31 +1,33 @@
-# SHXD–PJI：网络药理学、临床转录组与多尺度模拟
+# SHXD–PJI: baicalein, patient transcriptomics, and molecular simulations
 
-本目录是 SHXD–PJI 项目的集中工作包，并对应公开仓库 `mbc828/Computational-Biology` 的当前发布内容。当前文稿基线为 **v95（五靶点重对接、附录 H4 交叉引用与图 6E 检测限核定版）**。
+本目录对应公开仓库 `mbc828/Computational-Biology`。当前文稿基线为 **JEO final manuscript v09**；英文题目为 *Baicalein attenuates inflammation in macrophages stimulated with heat-killed Staphylococcus aureus: evidence from patient transcriptomics, molecular simulations, and cell-based assays*。
 
-## 本地目录
+## 当前公开内容
 
-| 目录 | 内容 | GitHub |
-|---|---|---|
-| `01_manuscript/` | v95 当前稿与近期历史版本 | 不上传 DOCX |
-| `02_figures/` | 从 v95 无损提取的 7 幅正文图、17 幅附录／补充图及图件清单 | 上传 |
-| `03_code/full_snapshot/` | 项目内代码的本地集中快照，保留来源相对路径并去重 | 不上传 |
-| `03_code/public/` | 经敏感信息检查和路径占位处理的公开代码快照 | 上传 |
-| `04_data/` | 处理后数据表、湿实验统计汇总、机器学习／毒理结果、MD 参数与溯源记录 | 上传公开部分 |
-| `05_documentation/` | 待补细节清单与实验记录模板 | 不上传 |
-| `06_source_material/` | 本地参考工作簿与来源材料 | 不上传 |
-| `07_audit/` | 整理前后清单、删除记录、校验报告 | 不上传 |
-| `manuscript/` | v95 可检索纯文本稿，链接至公开图件 | 上传 |
+| 路径 | 内容 |
+|---|---|
+| `manuscript/SHXD_PJI_JEO_v09_final_text.md` | 最终英文主稿的可检索文本、2 个表格、图注及正文图链接 |
+| `manuscript/SHXD_PJI_JEO_v09_supplementary_text.md` | 英文补充材料文本、9 个补充表及 17 幅补充图链接 |
+| `02_figures/main/` | 最终 7 幅正文图的 PNG 文件 |
+| `02_figures/high_resolution_tiff/` | 与最终正文图像素一致的 600 DPI TIFF 文件 |
+| `02_figures/supplementary/` | 17 幅补充图 |
+| `02_figures/graphical_abstract/` | 最终图文摘要的 TIFF 与 PNG 文件 |
+| `02_figures/figure_manifest.csv` | 24 幅正文／补充图的尺寸、图注、来源媒体关系和 SHA-256 |
+| `03_code/public/` | 经路径占位处理的分析、统计、制图与质量控制代码快照 |
+| `04_data/processed/` | 转录组、网络、结构、能量、突变体、抗菌和其他处理后数据 |
+| `04_data/processed/SHXD_PJI_JEO_Supplementary_Data_v01.xlsx` | 最终可机读补充数据，共 22 个工作表 |
+| `04_data/md_parameters/` | MD 参数、拓扑及逐体系参数映射 |
+| `REPRODUCIBILITY.md` | 数据、代码与复现说明 |
+| `MANIFEST_SHA256.json` | 当前公开文件的 SHA-256 清单 |
 
-## 公开内容边界
+`manuscript/` 中的 v90–v95 文本仅作为历史版本保留；当前版本以 v09 文件为准。本地 DOCX 投稿包、签署文件和声明表不上传。
 
-公开材料包括最终图件、处理后表格、图表与统计代码快照、结构分析代码、可用 MD 参数文件、机器学习结果摘要和当前文本稿。未公开患者可识别信息、历史废稿、原始测序归档、完整 MD 轨迹、原始全膜和本地临时工作目录。
+## 数据来源与复现
 
-公开代码是来源快照，不应在含本地路径占位符时直接运行。请先阅读 `03_code/public/README.md`，配置输入路径并核对依赖。完整复现还需要公共原始数据及文中说明的大体量轨迹。
+公共原始数据由论文所列 GEO、PDB、ProteomeXchange 编号和参考文献标识。公开代码是来源快照，并非无需配置的一键管线；运行前请阅读 `03_code/public/README.md`，配置输入路径、软件环境和依赖。
 
-## 数据与代码可得性
+完整 MD 轨迹因体积较大，按论文的数据可得性声明通过通讯作者提供。原始 WB 全膜、ELISA 原始板级记录、抗菌原始照片及投稿 Source Data 附件不在本公开仓库中；患者可识别信息、本地临时目录和内部审计工作目录同样排除。
 
-公共数据以 GEO、PDB、ProteomeXchange 编号和参考文献标识。完整 MD 轨迹因体积较大，按论文声明通过通讯作者提供。投稿前应以具体 commit 或 release 固定公开版本。
+## 本次最终图件修正
 
-## 当前待补事项
-
-详见本地 `05_documentation/文件汇总与待补细节_20261029.md`。重点是试剂／抗体与原始仪器记录、实验批次归属和网络药理学逐边来源表。商业 MRSA 参考菌株 BNCC330041 的身份与相关伦理表述已在 v93 统一；v95 已补齐五靶点重对接结果、IL-17A／CASP1 原始对接参数、附录 H4 交叉引用和图 6E 检测限表述，并补入单浓度黄芩素 24 μM 与图 6D 视野数。抗菌培养基消歧、暴露时间、vehicle 和复板属性仍待原执行记录确认。逐体系 MD 参数映射及 WB 原膜灰度核对已完成，WB Source Data 投稿附件包已在本地整理。原始全膜和附件包不公开上传主仓库，当前不因文件整理而新增湿实验。
+图 6 使用最终核定的红通道死菌计数、每组 3 个生物学重复／视野的稿件口径及 `1 × 10⁶ CFU/mL` 检测下限。相关处理后计数和公开脚本已同步。图 7 已替换为最终机制图；最终 1–6 号正文 PNG 与对应 600 DPI TIFF 经逐像素核对一致。

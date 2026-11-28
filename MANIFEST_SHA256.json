@@ -1,13 +1,15 @@
 {
-  "generated_utc": "2026-10-30T13:32:16.832439+00:00",
-  "baseline": "SHXD-PJI v92",
+  "generated_utc": "2026-11-28T08:53:25.683404+00:00",
+  "baseline": "SHXD-PJI JEO final manuscript v09",
   "algorithm": "SHA-256",
-  "file_count": 202,
+  "source_manuscript_sha256": "ef29ce6fd0ff8eabb22bf09f5b8cf248764b9ed4ca501ca87eb5b582bf767959",
+  "source_supplement_sha256": "394ea3328d5aa6d1ed4fff5579d567a570ba59977d2f105d371982e1ecf6f87e",
+  "file_count": 215,
   "files": [
     {
       "path": ".gitignore",
-      "bytes": 434,
-      "sha256": "6d332f1f62dfd08486cf813f735efc3a6eb1715e976be821816efe0dec277c89"
+      "bytes": 487,
+      "sha256": "b11ddf0e707f49c6f9334e24cc278f60489a80e8691ec1b6cbfeed508274d847"
     },
     {
       "path": "02_figures/editable/ELISA三因子_v2_prism.pzfx",
@@ -21,8 +23,53 @@
     },
     {
       "path": "02_figures/figure_manifest.csv",
-      "bytes": 16239,
-      "sha256": "1d49266dc44075b085fc89aa857233d8cc3626bc9f8906841d359e472337d53d"
+      "bytes": 19877,
+      "sha256": "8a3672bd3331a1485900f64318fe3dcb732314499953a461d39bc03e94084059"
+    },
+    {
+      "path": "02_figures/graphical_abstract/SHXD_PJI_JEO_Graphical_Abstract.png",
+      "bytes": 822384,
+      "sha256": "4ca4dfb14324e639a2a085a5b2f5717fd660cea03cfd84d0f00a56ad8742be7c"
+    },
+    {
+      "path": "02_figures/graphical_abstract/SHXD_PJI_JEO_Graphical_Abstract.tif",
+      "bytes": 1405584,
+      "sha256": "e9901477c5d575e01f350d25939011c4b64a93eaee8a28b3100720efb3759c3e"
+    },
+    {
+      "path": "02_figures/high_resolution_tiff/Figure_01.tif",
+      "bytes": 1195586,
+      "sha256": "f1c3f144f5df820d719bfebcb6eba76566ce9a91313203ca0de1f07aec637247"
+    },
+    {
+      "path": "02_figures/high_resolution_tiff/Figure_02.tif",
+      "bytes": 2245198,
+      "sha256": "3c63bbe827e8eeaafc12204161c12f9c4267471366dd526512c732877c3af993"
+    },
+    {
+      "path": "02_figures/high_resolution_tiff/Figure_03.tif",
+      "bytes": 3884744,
+      "sha256": "d7fa1cabf74f53d098c4b420e1e7acafb88cea2a9a453252039a2256a0be3944"
+    },
+    {
+      "path": "02_figures/high_resolution_tiff/Figure_04.tif",
+      "bytes": 8362548,
+      "sha256": "45145fccc74fc157c1360ceddef5912a4281b807dafcbe5ce77362bf77cc5185"
+    },
+    {
+      "path": "02_figures/high_resolution_tiff/Figure_05.tif",
+      "bytes": 2403502,
+      "sha256": "def2c35af983d3d0085366309c622764d7f3743ac118a826e87553b0212998d0"
+    },
+    {
+      "path": "02_figures/high_resolution_tiff/Figure_06.tif",
+      "bytes": 4073400,
+      "sha256": "6a5fee3d0e220b44f88b95891999f904e8d2c1a1869533249540eea94f7091e6"
+    },
+    {
+      "path": "02_figures/high_resolution_tiff/Figure_07.tif",
+      "bytes": 1775372,
+      "sha256": "0b87e43f6232e54245b6448d86f45d106dbd497bb0bf1676182a1223c91eb6b7"
     },
     {
       "path": "02_figures/main/Figure_01.png",
@@ -51,13 +98,13 @@
     },
     {
       "path": "02_figures/main/Figure_06.png",
-      "bytes": 2153879,
-      "sha256": "a73c289ebf17e98a558b65a772311ff50c29f8e2a99a1f88e85f236846cf7f50"
+      "bytes": 2163219,
+      "sha256": "cdd4869dbd9f2713c28840f75c4fcfcc566e2fdbfed8aed7a7774031549215df"
     },
     {
       "path": "02_figures/main/Figure_07.png",
-      "bytes": 676830,
-      "sha256": "3c9c282de1ac4531aa12679632330616d41d526af3ced58ce0c33e5b4f1fd4f2"
+      "bytes": 707113,
+      "sha256": "d6429bdb88740391c7144ef4cf7db797a3623a5d38e038f5e459c3b1c9158132"
     },
     {
       "path": "02_figures/supplementary/Figure_A1_1.png",
@@ -186,8 +233,8 @@
     },
     {
       "path": "03_code/public/outputs/count_antibacterial_20261022.py",
-      "bytes": 3725,
-      "sha256": "dea3991e4ed8102657cde16d093c7d7d8532f39f035fd9b30fed22388cb66b1f"
+      "bytes": 3889,
+      "sha256": "49134f6dc7867a196dafb6459cf8697df186254c0dfc6cc772e7bf02e5016ed2"
     },
     {
       "path": "03_code/public/outputs/elisa_redraw_20261026/redo_elisa_20261026.py",
@@ -326,8 +373,13 @@
     },
     {
       "path": "03_code/public/outputs/manuscript_v21_github_release/review_v94/draw_fig6_v94.py",
-      "bytes": 4150,
-      "sha256": "d5690c3aa382da1e491593fc3f09e4071c3612e94b7106f71525b06b03e8f4b3"
+      "bytes": 4161,
+      "sha256": "6157f844aacb7c2b9ce40e48112c2a01f8db1767a0a3e786d0cff1229eb6c475"
+    },
+    {
+      "path": "03_code/public/outputs/manuscript_v21_github_release/review_v98/update_figure6d_channel_qc.py",
+      "bytes": 3759,
+      "sha256": "f3ff75fa34bec031bbe06acee29ecb40d38901c7f06236127d693df75bd3083f"
     },
     {
       "path": "03_code/public/outputs/wave3_i165a_coptisine_analysis_20261025/analyze_full_wave3.py",
@@ -463,6 +515,11 @@
       "path": "04_data/md_parameters/protocol/nvt.mdp",
       "bytes": 855,
       "sha256": "879a28b32fb9f3f41750f127da11cd9a5e2ea7de6b0d74809f4f4802388a5fdf"
+    },
+    {
+      "path": "04_data/processed/SHXD_PJI_JEO_Supplementary_Data_v01.xlsx",
+      "bytes": 1299186,
+      "sha256": "9b31b78aebe6daf772c624b3ba60db7363ec34864ac6b612c260810dbcb63309"
     },
     {
       "path": "04_data/processed/admet_xval/admetlab2_batch.py",
@@ -881,8 +938,8 @@
     },
     {
       "path": "04_data/processed/wetlab/antibacterial_counts_20261022.csv",
-      "bytes": 850,
-      "sha256": "12725ff8ce8f1cf56b79caa0fad6f070a6732e01a15e3af47526023b4033e561"
+      "bytes": 833,
+      "sha256": "cb6b285ca4accec95ee23e977010743e72ad86402b957fd117e28de0f3e71135"
     },
     {
       "path": "04_data/processed/wetlab/antibacterial_gradient_reporting_v94.csv",
@@ -976,13 +1033,23 @@
     },
     {
       "path": "README.md",
-      "bytes": 2793,
-      "sha256": "d0a285242047d65ec97bbff22fdf46387c44dc671db76f1996310f4a293b76dd"
+      "bytes": 2703,
+      "sha256": "8dca0f6f5042f3cbf57812aeec074aa0678fee0a9217f0a2bbfd127553567a1a"
     },
     {
       "path": "REPRODUCIBILITY.md",
-      "bytes": 2459,
-      "sha256": "a38cbaf7648f9a75adc5dba34838d6dd5fae17b87182293db2669a8be0aee436"
+      "bytes": 3088,
+      "sha256": "9b9b8b243c39f20ff07073b26b6859bc9953b78ee63c343fdd084a9e940d8c92"
+    },
+    {
+      "path": "manuscript/SHXD_PJI_JEO_v09_final_text.md",
+      "bytes": 46606,
+      "sha256": "559825ecca58694f3766756bf89f1fc6500d80a960f12c85ebe6b0d59fbf9d22"
+    },
+    {
+      "path": "manuscript/SHXD_PJI_JEO_v09_supplementary_text.md",
+      "bytes": 46592,
+      "sha256": "0c59c32cf022d923d9e702bd7012fe5660bda28684cd897fad97874380701d39"
     },
     {
       "path": "manuscript/SHXD_PJI_v90_text.md",
